@@ -15,7 +15,7 @@
 
 ## Data
 
-- **data/case600/**: A synthetic benchmark cohort of 600 cases, with one VCF per case grouped by data source:
+- **data/case600/**: A synthetic benchmark cohort of 600 cases. `sample_info.json` contains 600 records grouped into `omim`, `gpcards`, and `hgmd` (200 cases each); each record includes a case ID, phenotype description, HPO terms, and pathogenic variants. The cohort VCF files are grouped by data source:
   - `GPCards_200/` — 200 synthetic cases derived from GPCards
   - `HGMD_200/` — 200 synthetic cases derived from HGMD
   - `OMIM_200/` — 200 synthetic cases derived from OMIM
